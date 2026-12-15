@@ -10,14 +10,14 @@ let zaman,acikListe=false;
 function haber(m){const e=$('haber');e.textContent=m;e.classList.add('acik');clearTimeout(zaman);zaman=setTimeout(()=>e.classList.remove('acik'),1600)}
 function sira(){let id=null;try{id=localStorage.getItem('sira')}catch(e){}return DERSLER.find(x=>x.id==id)||DERSLER.find(x=>!oku().includes(x.id))||DERSLER[0]}
 function siraYaz(x){try{localStorage.setItem('sira',x.id)}catch(e){}}
-const SEVIYE={1:'🌱 1. Seviye · Şekillerle çizmek',2:'🌷 2. Seviye · Kılavuz çizgiler ve detay',3:'🌳 3. Seviye · Form ve gölge',4:'👑 4. Seviye · Ressam',5:'💎 5. Seviye · Usta'};
+const SEVIYE={1:'🌱 1. Seviye · Şekillerle çizmek',2:'🌷 2. Seviye · Kılavuz çizgiler ve detay',3:'🌳 3. Seviye · Form ve gölge',4:'👑 4. Seviye · Ressam',5:'💎 5. Seviye · Usta',6:'🏙️ 6. Seviye · Perspektif'};
 let d,i,h=0,kare=0;
 function oku(){try{return JSON.parse(localStorage.getItem('biten'))||[]}catch(e){return[]}}
 function kaydet(id){try{localStorage.setItem('biten',JSON.stringify([...new Set([...oku(),id])]))}catch(e){}}
 const yol=(p,c)=>`<path class="cz ${c}" pathLength="1" d="${p}"/>`;
 const gol=p=>`<path class="golge" d="${p}"/>`;
 const DEF='<defs><pattern id="tarama" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#4b3a47" opacity=".12"/><path d="M0 0V9" stroke="#4b3a47" stroke-width="2.5" opacity=".35"/></pattern></defs>';
-const RENK={1:'#eafbea',2:'#fff0f6',3:'#f0ebff',4:'#fff7d9',5:'#e6f4ff'};
+const RENK={1:'#eafbea',2:'#fff0f6',3:'#f0ebff',4:'#fff7d9',5:'#e6f4ff',6:'#ffeee2'};
 const resim=x=>x.adimlar.map(a=>(a.golge||[]).map(gol).join('')+(a.cizgiler||[]).map(p=>yol(p,'eski')).join('')).join('');
 function ac(x){uyanik(true);d=x;siraYaz(x);i=0;$('ev').hidden=true;$('bitti').hidden=true;$('ders').hidden=false;goster()}
 let sesli=false;
