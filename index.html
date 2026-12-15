@@ -2,7 +2,6 @@
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Çizzy</title><meta name="theme-color" content="#ff8cc6">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.json">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
 <main id="ev">
   <div class="kahraman"><img src="icon.svg" alt=""><h1>Çizzy</h1><p>Kağıdını al, kalemini al. Birlikte çizelim!</p>
@@ -10,15 +9,19 @@
   <div id="simdi"></div>
   <button id="hepsi"></button>
   <div id="yol" hidden></div>
+  <section id="resimlerim" hidden><h3 class="seviye">🖼️ Resimlerim</h3><div id="galeri"></div></section>
+  <div class="ayar"><span>Rengini seç</span><div id="renkler"></div><button id="kur">📲 Uygulama olarak yükle</button></div>
 </main>
 <main id="ders" hidden>
-  <header><button id="geriEv" aria-label="Ana sayfa">🏠</button><h2 id="baslik"></h2><button id="ses" aria-label="Sesli okuma"></button></header>
+  <header><button id="geriEv" aria-label="Ana sayfa">🏠</button><h2 id="baslik"></h2><span class="sag"><button id="liste" aria-label="Başka ders seç">📚</button><button id="ses" aria-label="Sesli okuma"></button></span></header>
   <div class="cubuk"><div id="cubuk"></div></div>
   <div id="kagit"><div id="haber"></div><svg id="svg" viewBox="-10 -10 420 420"></svg></div>
   <aside><span id="sayac"></span><p id="yazi"></p>
   <nav><button id="geri"><i>⬅️</i><span>Önceki adım</span></button><button id="tekrar"><i>🔁</i><span>Tekrar göster</span></button><button id="hiz"><i></i><span></span></button><button id="ileri"></button></nav></aside>
 </main>
-<div id="bitti" hidden><div><svg id="eser" viewBox="-10 -10 420 420"></svg><h2>Harikasın! 🎉</h2><p>Bunu sen çizdin. İstersen boya, köşesine de adını yaz. Gerçek ressamlar imza atar!</p><button id="sonraki">Sıradaki resim ➡️</button><button id="bittiEv" class="ikincil">🏠 Ana sayfa</button></div></div>
+<div id="bitti" hidden><div><svg id="eser" viewBox="-10 -10 420 420"></svg><h2>Harikasın! 🎉</h2><p>Bunu sen çizdin. İstersen boya, köşesine de adını yaz. Gerçek ressamlar imza atar!</p><button id="sonraki">Sıradaki resim ➡️</button><label class="foto">📷 Çizdiğimin fotoğrafını ekle<input id="foto" type="file" accept="image/*" hidden></label><button id="bittiEv" class="ikincil">🏠 Ana sayfa</button></div></div>
+<div class="ortu" id="secici" hidden><div><header><h2>Ne çizmek istersin?</h2><button id="kapat" aria-label="Kapat">✖️</button></header><div id="seciciYol"></div></div></div>
+<div class="ortu" id="rehber" hidden><div><header><h2>📲 Uygulama yap</h2><button id="rehberKapat" aria-label="Kapat">✖️</button></header><ol id="tarif"></ol></div></div>
 <!-- Yeni ders eklemek için buraya bir satır ekle -->
 <script>const DERSLER=[];</script>
 <script src="dersler/kedi.js"></script>
@@ -32,6 +35,16 @@
 <script src="dersler/gul.js"></script>
 <script src="dersler/goz.js"></script>
 <script src="dersler/sato.js"></script>
-<script src="dersler/prenses.js"></script>
+<script src="dersler/cupcake.js"></script>
+<script src="dersler/balik.js"></script>
+<script src="dersler/panda.js"></script>
+<script src="dersler/kaplumbaga.js"></script>
+<script src="dersler/balon.js"></script>
+<script src="dersler/kugu.js"></script>
+<script src="dersler/yunus.js"></script>
+<script src="dersler/vazo.js"></script>
+<script src="dersler/mandala.js"></script>
+<script src="dersler/fener.js"></script>
+<script src="dersler/tavus.js"></script>
 <script src="app.js"></script>
 </body></html>
