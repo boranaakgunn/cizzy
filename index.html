@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çizzy</title><meta name="theme-color" content="#ff8cc6">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<main id="ev">
+  <div class="kahraman"><img src="icon.svg" alt=""><h1>Çizzy</h1><p>Kağıdını al, kalemini al. Birlikte çizelim!</p>
+  <div class="ilerleme"><div id="dolu"></div></div><small id="kac"></small></div>
+  <div id="simdi"></div>
+  <button id="hepsi"></button>
+  <div id="yol" hidden></div>
+</main>
+<main id="ders" hidden>
+  <header><button id="geriEv" aria-label="Ana sayfa">🏠</button><h2 id="baslik"></h2><button id="ses" aria-label="Sesli okuma"></button></header>
+  <div class="cubuk"><div id="cubuk"></div></div>
+  <div id="kagit"><div id="haber"></div><svg id="svg" viewBox="-10 -10 420 420"></svg></div>
+  <aside><span id="sayac"></span><p id="yazi"></p>
+  <nav><button id="geri"><i>⬅️</i><span>Önceki adım</span></button><button id="tekrar"><i>🔁</i><span>Tekrar göster</span></button><button id="hiz"><i></i><span></span></button><button id="ileri"></button></nav></aside>
+</main>
+<div id="bitti" hidden><div><svg id="eser" viewBox="-10 -10 420 420"></svg><h2>Harikasın! 🎉</h2><p>Bunu sen çizdin. İstersen boya, köşesine de adını yaz. Gerçek ressamlar imza atar!</p><button id="sonraki">Sıradaki resim ➡️</button><button id="bittiEv" class="ikincil">🏠 Ana sayfa</button></div></div>
+<!-- Yeni ders eklemek için buraya bir satır ekle -->
+<script>const DERSLER=[];</script>
+<script src="dersler/kedi.js"></script>
+<script src="dersler/tavsan.js"></script>
+<script src="dersler/kelebek.js"></script>
+<script src="dersler/baykus.js"></script>
+<script src="dersler/tilki.js"></script>
+<script src="dersler/unicorn.js"></script>
+<script src="dersler/yuz.js"></script>
+<script src="dersler/denizkizi.js"></script>
+<script src="dersler/gul.js"></script>
+<script src="dersler/goz.js"></script>
+<script src="dersler/sato.js"></script>
+<script src="dersler/prenses.js"></script>
+<script src="app.js"></script>
+</body></html>
